@@ -1,0 +1,11 @@
+name,category,quantity,unit,purchaseDate,expiryDate,location,notes,barcode,imageUrl
+Fresh Milk,Dairy,2,L,2025-12-01,2025-12-10,Refrigerator,Organic whole milk,,
+Whole Wheat Bread,Bakery,1,pcs,2025-12-04,2025-12-06,Pantry,Freshly baked,,
+Red Apples,Fruits,5,kg,2025-12-03,2025-12-15,Counter,Organic red delicious,,
+Chicken Breast,Meat,1.5,kg,2025-12-04,2025-12-08,Freezer,Fresh chicken breast,,
+Orange Juice,Beverages,2,L,2025-12-02,2025-12-12,Refrigerator,100% pure orange juice,,
+Cheddar Cheese,Dairy,0.5,kg,2025-12-01,2025-12-20,Refrigerator,Aged cheddar,,
+Tomatoes,Vegetables,2,kg,2025-12-04,2025-12-11,Counter,Fresh roma tomatoes,,
+Pasta,Other,1,packets,2025-11-15,2026-11-15,Pantry,Whole grain pasta,,
+Yogurt,Dairy,6,pcs,2025-12-03,2025-12-09,Refrigerator,Greek yogurt,,
+Bananas,Fruits,1.5,kg,2025-12-04,2025-12-07,Counter,Ripe bananas,,
